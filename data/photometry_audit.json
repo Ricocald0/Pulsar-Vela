@@ -1,0 +1,46 @@
+{
+  "omega_sr": 0.015305523616500533,
+  "volume_shell_215_359pc_pc3": 184679.516554748,
+  "volume_100_600pc_pc3": 1096895.8591825382,
+  "M_G_raw_volume_complete_limit_mag": 8.1,
+  "n_100_600pc_total": 17314,
+  "n_100_600pc_gspphot_clean": 15430,
+  "n_100_600pc_volume_complete": 13275,
+  "gspphot_audit": {
+    "km_dwarfs_d_lt_300_n": 1711,
+    "km_dwarfs_d_lt_300_median_ag_mag": 0.4725,
+    "km_dwarfs_d_lt_300_p84_ag_mag": 0.5502,
+    "fg_stars_d_lt_300_n": 632,
+    "fg_stars_d_lt_300_median_ag_mag": 0.0518,
+    "fg_stars_d_lt_300_p84_ag_mag": 0.1191,
+    "spurious_ag_offset_km_minus_fg_mag": 0.4206,
+    "empirical_ebpminrp_over_ag_median": 0.5372,
+    "empirical_ebpminrp_over_ag_iqr": 0.0235,
+    "v2_assumed_ebpminrp_over_ag": 0.55
+  },
+  "vela_shell_215_359pc": {
+    "d_min_pc": 215.25,
+    "d_max_pc": 358.75,
+    "n_total": 3686,
+    "n_gspphot_clean": 3141,
+    "n_missing_gspphot": 545,
+    "n_oba_v2_legacy": 60,
+    "n_OB_strict_clean": 10,
+    "n_OB_recovered_no_gspphot": 7,
+    "n_OB_total_v3": 17,
+    "n_earlyA_clean": 21,
+    "n_earlyA_recovered_no_gspphot": 6,
+    "n_F_contaminants_in_v2_cut": 8,
+    "n_PMS_candidates_10_32Myr": 44
+  },
+  "volumetric_density": {
+    "rho_vol_complete_mean_100_600_pc3": 0.012102333953465003,
+    "rho_vol_complete_at_vela_287pc_pc3": 0.011920434676050893,
+    "rho_vol_complete_at_vela_err_pc3": 0.0006803351417507153,
+    "rho_vol_peak_d_mid_pc": 430.0,
+    "rho_vol_peak_value_pc3": 0.015297642480523675,
+    "ag_teff4800_at_200pc_mag": 0.06859999895095825,
+    "ag_teff4800_at_290pc_mag": 0.08030000329017639,
+    "ag_teff4800_at_550pc_mag": 0.14180000126361847
+  }
+}
