@@ -1,6 +1,7 @@
 # Statistical Characterization of Stellar Population in the Vela Pulsar Neighborhood in Gamma-Ray Source Environments
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BayronValle/espace2027-vela-pulsar/blob/main/VELA_eSPACE2027_validacion.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]
+(https://colab.research.google.com/drive/1vC1nIgmiJ4PMaCc-f4xIJQJ9nRGRIko2#scrollTo=a30aec3a)
 
 **Authors:** José García (Universidad Técnica de Manabí, UTM), Bayron Antonio Valle Jumbo (ESPOCH), Mauro Rodriguez (UTM), Ernesto Camacho (Pontificia Universidad Católica de Chile, PUC Chile)
 
