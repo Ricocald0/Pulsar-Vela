@@ -1,0 +1,36 @@
+% Table 1: Master Summary of the Vela Pulsar Stellar & Gamma-Ray Neighborhood (IOP Publishing format)
+\begin{table*}[htbp]
+\centering
+\caption{Astrometric, photometric, volumetric, kinematic, and $\gamma$-ray environmental parameters of the PSR~J0835$-$4510 neighborhood ($r \leq 4.0^\circ$), contrasting Prototype~v2 with the calibrated Version~v3 pipeline.}
+\label{tab:vela_summary}
+\footnotesize
+\begin{tabular}{llcc}
+\toprule
+Category & Parameter / Metric & Prototype v2 & Version v3 (This Work) \\
+\midrule
+Astrometry \& & Cone radius $\theta_{\max}$ [deg] & $3.99^\circ$ (Gaia) / $3.00^\circ$ (Fermi) & $4.00^\circ$ (Gaia \& Fermi) \\
+Completeness & Distance range queried [pc] & $215\text{--}359$ (shell only) & $100\text{--}600$ ($\varpi \in [1.60, 10.10]$~mas) \\
+ & Verified Gaia DR3 sample $N_{\mathrm{DR3}}$ & $3,936$ (\texttt{TOP 2.8e9}) & $18,557$ (\texttt{COUNT(*)} verified, 4-quad.) \\
+ & Stars in Vela shell ($215.25\text{--}358.75$~pc) & $3,676$ & $3,686$ \\
+ & Gaia DR4 TAP cross-validation status & Not tested & Probed (Schema listed; ESA HTTP 503) \\
+\midrule
+Photometry \& & Extinction \& reddening treatment & \texttt{fillna(0)}, $0.55\,A_G$ & Official \texttt{ebpminrp\_gspphot} ($N=3,141$) \\
+Tomography & Empirical $E(G_{\mathrm{BP}}-G_{\mathrm{RP}})/A_G$ (median, IQR) & $0.550$ (fixed) & $0.537$ ($\mathrm{IQR}=0.024$) \\
+ & K/M dwarf spurious $A_G$ bias ($d<300$~pc) [mag] & Uncorrected & $+0.421$ ($\langle A_G\rangle_{\mathrm{KM}}=0.47$ vs $0.05$) \\
+ & Strict OB / Early-A candidates in shell & $66$ mixed ($<0.6$~mag) & $10+7\text{ rec.}$ OB / $21+6\text{ rec.}$ A \\
+ & Young PMS candidates (10--32~Myr MIST v1.2) & Not evaluated & $44$ \\
+ & Volume-complete $\rho(287\text{ pc})$ [$10^{-2}\text{ pc}^{-3}$] & Raw counts $N(d)$ & $1.19 \pm 0.07$ ($M_{G,\mathrm{raw}}<8.1$) \\
+\midrule
+5D Kinematic & Phase-space coordinates \& scaling & $(x,y,d,\mu_{\alpha*},\mu_\delta)$, Std. & $(X,Y,Z,v_l,v_b)$, \texttt{RobustScaler} \\
+Clustering & Largest cluster fraction in Vela shell & $52.0\%$ (percolation) & $<5\%$ (zero disk percolation) \\
+ & Internal 2D velocity dispersion $\sigma_{v,2\mathrm{D}}$ [km~s$^{-1}$] & $18.4$ (field disk) & $0.8\text{--}3.5$ (co-moving groups) \\
+ & Physically validated groups (shell / $200\text{--}450$~pc) & $0$ valid ($2$ artifacts) & $3$ (shell) / $6$ ($200\text{--}450$~pc) \\
+\midrule
+Fermi-LAT \& & 4FGL-DR4 sources in cone / PSR $F_\gamma$ [erg~cm$^{-2}$~s$^{-1}$] & $12$ ($3^\circ$) / $9.200\times10^{-9}$ & $25$ ($4^\circ$) / $9.283e-09$ (official) \\
+Monte Carlo & Isotropic luminosity $L_{\gamma,\mathrm{iso}}$ ($f_\Omega=1$) [erg~s$^{-1}$] & $9.07\times10^{34}$ (no err.) & $(9.15 \pm 1.15)\times10^{34}$ \\
+($N=10^4$) & Closest star $r_{3\mathrm{D}}$ [pc] ($\sigma_{d,\mathrm{PSR}}=\pm18$~pc) & $1.59$ (fixed $d_0$) & $12.5$ $[4.0, 25.6]$ (P5: $2.0$) \\
+ & Closest star $F_{\gamma,\mathrm{iso}}$ [erg~cm$^{-2}$~s$^{-1}$] & $3.00\times10^{-4}$ (point) & $\mathrm{P50}=4.97e-06$ ($\mathrm{P95}<1.98e-04$) \\
+VLBI Traceback & Runaway companions ($v_{\mathrm{pec,2D}}>30$~km~s$^{-1}$, $10\text{--}25$~kyr) & Not evaluated & $0$ confirmed ($1499$ field HV stars; $G<17$) \\
+\bottomrule
+\end{tabular}
+\end{table*}
